@@ -62,3 +62,5 @@ Password: password
  Author
 Gavin Ganza System Engineer & Student at African Leadership University (ALU)
 
+Link to youtube Demo video for Cryptocurrency Market Tracker
+  https://youtu.be/oKvNc8JzN8U 
