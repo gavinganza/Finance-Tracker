@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finance Market Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Cryptocurrency Market Tracker</h1>
+        <button id="logoutBtn">Logout</button>
+    </header>
+
+    <main>
+        <div id="serverBanner" style="text-align: center; color: #666; font-size: 0.9em; margin-bottom: 10px;"></div>
+
+        <div class="controls">
+            <input type="text" id="searchInput" placeholder="Search by name or symbol...">
+            <select id="sortSelect">
+                <option value="marketCap">Sort by Market Cap</option>
+                <option value="priceDesc">Price: High to Low</option>
+                <option value="priceAsc">Price: Low to High</option>
+            </select>
+        </div>
+
+        <div id="errorMessage" class="error hidden"></div>
+        <div id="loading" class="loading hidden">Fetching live market data...</div>
+        
+        <table id="dataTable">
+            <thead>
+                <tr>
+                    <th>Asset</th>
+                    <th>Symbol</th>
+                    <th>Price (USD)</th>
+                    <th>24h Change</th>
+                    <th>Market Cap</th>
+                </tr>
+            </thead>
+            <tbody id="dataBody">
+                </tbody>
+        </table>
+    </main>
+
+    <script src="app.js"></script>
+    <script>
+    document.getElementById('logoutBtn').addEventListener('click', () => {
+        
+        localStorage.removeItem('isLoggedIn'); 
+        sessionStorage.clear();
+
+        
+        window.location.href = 'login.html'; 
+    });
+    </script>
+</body>
+</html>
